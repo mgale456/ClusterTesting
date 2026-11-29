@@ -177,14 +177,12 @@ spec:
     metrics:
       main:
         enabled: false
-    redis:
-      enabled: true
-      includeCommon: true
     # CANNOT be defined in above yaml section
     queryLog:
       # optional one of: mysql, postgresql, csv, csv-client. If empty, log to console
       type: ""
-
-    cnpg:
-      main:
+    dependencies:
+      valkey:
+        enabled: true
+      postgresql:
         enabled: false
