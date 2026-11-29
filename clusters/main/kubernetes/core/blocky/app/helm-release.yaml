@@ -186,3 +186,6 @@ spec:
         enabled: true
       postgresql:
         enabled: false
+        depconfig:
+          postgresqlUsername: blocky
+          postgresqlDatabase: blocky
