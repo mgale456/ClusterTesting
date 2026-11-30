@@ -63,6 +63,9 @@ spec:
         enabled: true
         mountPath: /mgale/db
         storageClass: miroir-local
+    dependencies:
+      postgresql:
+        enabled: false
 
     configmap:
       config:
