@@ -9,7 +9,7 @@ spec:
   chart:
     spec:
       chart: blocky
-      version: 24.5.1
+      version: 25.2.0
       sourceRef:
         kind: HelmRepository
         name: truecharts
@@ -42,7 +42,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
       dot:
         enabled: true
@@ -52,7 +51,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
       https:
         enabled: true
@@ -62,7 +60,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
 
     # -- set blocking settings using Lists
@@ -177,14 +174,7 @@ spec:
     metrics:
       main:
         enabled: false
-    redis:
-      enabled: true
-      includeCommon: true
     # CANNOT be defined in above yaml section
     queryLog:
       # optional one of: mysql, postgresql, csv, csv-client. If empty, log to console
       type: ""
-
-    cnpg:
-      main:
-        enabled: false
