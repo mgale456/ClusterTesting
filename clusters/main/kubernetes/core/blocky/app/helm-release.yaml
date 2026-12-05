@@ -42,7 +42,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
       dot:
         enabled: true
@@ -52,7 +51,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
       https:
         enabled: true
@@ -62,7 +60,6 @@ spec:
         integrations:
           metallb:
             enabled: true
-            loadBalancerIP: ${BLOCKY_IP}
         #sharedKey: blocky
 
     # -- set blocking settings using Lists
