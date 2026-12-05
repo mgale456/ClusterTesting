@@ -178,3 +178,14 @@ spec:
     queryLog:
       # optional one of: mysql, postgresql, csv, csv-client. If empty, log to console
       type: ""
+
+
+    secret:
+      datasource:
+        enabled: false # required to disable CNPG - the secret contains references
+
+    dependencies:
+      valkey:
+        enabled: true
+      postgresql:
+        enabled: false # disable persistent quuery logging
