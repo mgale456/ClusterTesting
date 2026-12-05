@@ -9,7 +9,7 @@ spec:
   chart:
     spec:
       chart: fireflyiii
-      version: 35.2.6
+      version: 36.0.0
       sourceRef:
         kind: HelmRepository
         name: truecharts
@@ -32,15 +32,18 @@ spec:
     workload:
       main:
         replicas: 0
-    cnpg:
-      main:
-        #mode: recovery
-        backups:
-          enabled: true
-          credentials: mys3
-        recovery:
-          enabled: true
-          credentials: mys3
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
+        main:
+          #mode: recovery
+          backups:
+            enabled: true
+            credentials: mys3
+          recovery:
+            enabled: true
+            credentials: mys3
     credentials:
       mys3:
         type: s3
