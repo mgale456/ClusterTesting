@@ -178,11 +178,3 @@ spec:
     queryLog:
       # optional one of: mysql, postgresql, csv, csv-client. If empty, log to console
       type: ""
-    dependencies:
-      valkey:
-        enabled: true
-      postgresql:
-        enabled: false
-        depconfig:
-          postgresqlUsername: blocky
-          postgresqlDatabase: blocky
