@@ -37,7 +37,7 @@ spec:
     image:
       repository: ghcr.io/hotio/cloudflareddns
       pullPolicy: IfNotPresent
-      tag: latest@sha256:c837f15eb6b70f9d651964077e4f528ca8d41990e8b0d7242ecb1adae427deca
+      tag: latest@sha256:3cca59609322e54b111434a8a44f1bd497940d364471a5703fbce6ee14d59d61
     TZ: ${TZ}
     cloudflareddns:
       api_token: ${DOMAIN_0_CLOUDFLARE_TOKEN}
