@@ -58,16 +58,20 @@ spec:
               enabled: true
             src:
               enabled: true
-    cnpg:
-      main:
-        mode: recovery
-        backups:
-          enabled: true
-          revision: "2"
-          credentials: mys3
-        recovery:
-          revision: "2"
-          credentials: mys3
+
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
+        main:
+          mode: recovery
+          backups:
+            enabled: true
+            revision: "2"
+            credentials: mys3
+          recovery:
+            revision: "2"
+            credentials: mys3
     route:
       main:
         enabled: true
