@@ -9,7 +9,7 @@ spec:
   chart:
     spec:
       chart: lldap
-      version: 10.1.4
+      version: 11.0.0
       sourceRef:
         kind: HelmRepository
         name: truecharts
@@ -58,16 +58,19 @@ spec:
               enabled: true
             src:
               enabled: true
-    cnpg:
-      main:
-        mode: recovery
-        backups:
-          enabled: true
-          revision: "2"
-          credentials: mys3
-        recovery:
-          revision: "2"
-          credentials: mys3
+
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
+          mode: recovery
+          backups:
+            enabled: true
+            revision: "2"
+            credentials: mys3
+          recovery:
+            revision: "2"
+            credentials: mys3
     route:
       main:
         enabled: true
