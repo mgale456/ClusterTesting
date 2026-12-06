@@ -18,6 +18,9 @@ spec:
       publicUrl: https://konflate.${INGRESS_URL}
       mcp: false
       #appClientId: ${KONFLATE_APP_CLIENT_ID}
+      extraEnv:
+        - name: FLATE_API_VERSIONS
+          value: "barmancloud.cnpg.io/v1/ObjectStore"
     secret:
       existingSecret: konflate-secrets
       #webhookSecret: "${KONFLATE_WEBHOOK_SECRET}"
