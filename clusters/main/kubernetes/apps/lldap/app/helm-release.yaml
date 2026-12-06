@@ -63,7 +63,6 @@ spec:
       postgresql:
         operator:
           pgVersion: 16
-        main:
           mode: recovery
           backups:
             enabled: true
