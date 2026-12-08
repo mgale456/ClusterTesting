@@ -193,9 +193,6 @@ spec:
           initContainers:
             download-dashboards:
               enabled: true
-              type: init
-              imageSelector: alpineImage
-              command: /download-dashboards.sh
           containers:
             main:
               env:
