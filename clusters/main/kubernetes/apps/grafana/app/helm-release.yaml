@@ -263,8 +263,7 @@ spec:
     podOptions:
       automountServiceAccountToken: true
 
-    cnpg:
-      main:
-        enabled: true
-        user: grafana
-        database: grafana
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
