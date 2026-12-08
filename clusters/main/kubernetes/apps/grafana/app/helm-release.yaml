@@ -9,7 +9,7 @@ spec:
   chart:
     spec:
       chart: grafana
-      version: 24.2.5
+      version: 25.0.1
       sourceRef:
         kind: HelmRepository
         name: truecharts
@@ -193,9 +193,6 @@ spec:
           initContainers:
             download-dashboards:
               enabled: true
-              type: init
-              imageSelector: alpineImage
-              command: /download-dashboards.sh
           containers:
             main:
               env:
@@ -263,8 +260,7 @@ spec:
     podOptions:
       automountServiceAccountToken: true
 
-    cnpg:
-      main:
-        enabled: true
-        user: grafana
-        database: grafana
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
