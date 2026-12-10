@@ -31,7 +31,7 @@ spec:
     TZ: ${TZ}
     image:
       repository: ghcr.io/music-assistant/server
-      tag: 2.10.15
+      tag: 2.10.16
     service:
       main:
         type: LoadBalancer
