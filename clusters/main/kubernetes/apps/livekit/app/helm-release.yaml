@@ -36,7 +36,7 @@ spec:
       tag: v1.13.11@sha256:25cd902de7cacbd5f1f779f6a6ac1eae20ba8f56b0935934ce6b0ab80d1e3d20
     jwt-image:
       repository: ghcr.io/element-hq/lk-jwt-service
-      tag: 0.10.0@sha256:b821befeb148929825f1a9059253d9faa0764991f45c07a91db5ad21a81c2dde
+      tag: 0.10.1@sha256:52f52d95aa999f225dc38bd69ac521a73cda7379388b9f80acba5961fa6e94c9
     workload:
       main:
         enabled: true
