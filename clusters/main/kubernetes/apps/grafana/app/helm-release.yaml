@@ -94,7 +94,7 @@ spec:
           marketplace:
             # renovate: depName="kubernetes-views-nodes"
             id: 15757
-            revision: 43
+            revision: 47
         k8s-views-namespaces: # https://github.com/dotdc/grafana-dashboards-kubernetes/tree/master
           enabled: true
           failOnError: false
