@@ -70,7 +70,8 @@ spec:
           recovery:
             revision: "2"
             credentials: mys3
-            pitrTarget: 2026-12-10T00:00:00.000Z
+            pitrTarget:
+              time: 2026-12-10T00:00:00.000Z
     route:
       main:
         enabled: true
