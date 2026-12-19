@@ -259,8 +259,3 @@ spec:
 
     podOptions:
       automountServiceAccountToken: true
-
-    dependencies:
-      postgresql:
-        operator:
-          pgVersion: 16
