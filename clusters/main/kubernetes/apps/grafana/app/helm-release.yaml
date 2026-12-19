@@ -105,7 +105,7 @@ spec:
           marketplace:
             # renovate: depName="kubernetes-views-nodes"
             id: 15758
-            revision: 46
+            revision: 48
         cert-manager:
           enabled: true
           failOnError: false
