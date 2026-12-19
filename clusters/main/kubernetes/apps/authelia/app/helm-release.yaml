@@ -60,6 +60,11 @@ spec:
         data:
           private.pem: |
             {{ genPrivateKey "rsa" | nindent 2 | trim }}
+
+    dependencies:
+      postgresql:
+        operator:
+          pgVersion: 16
     # All configuration options should be put under this. Supports all upstream options
     authelia:
       session:
