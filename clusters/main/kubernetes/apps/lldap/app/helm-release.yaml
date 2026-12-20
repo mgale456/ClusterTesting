@@ -70,8 +70,9 @@ spec:
           recovery:
             revision: "2"
             credentials: mys3
-            pitrTarget:
-              time: 2026-12-15T00:03:00.000Z
+            #pitrTarget:
+            #  time: 2026-12-15T00:03:00.000Z
+            destinationPath: "s3://mgale456cluster/lldap/cnpg/lldap-cnpg-main-r2/base/20261213T0000"
     route:
       main:
         enabled: true
