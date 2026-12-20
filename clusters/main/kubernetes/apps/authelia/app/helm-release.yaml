@@ -54,6 +54,15 @@ spec:
         readOnly: true
         type: secret
         objectName: private-pem-secret
+      users:
+        enabled: true
+        type: configmap
+        mountPath: /opt/mg/users.yaml
+        subPath: users.yaml
+        readOnly: true
+        objectName: authelia-users
+        optional: true
+        expandObjectName: false
     secret:
       private-pem-secret:
         enabled: true
@@ -73,16 +82,28 @@ spec:
           - domain: ${INGRESS_URL}
             authelia_url: https://auth.${INGRESS_URL}
       authentication_backend:
+        file:
+          path: '/opt/mg/users.yaml'
+          watch: false
+          password:
+            algorithm: 'argon2'
+            argon2:
+              variant: 'argon2id'
+              iterations: 3
+              memory: 2097152
+              parallelism: 1
+              key_length: 32
+              salt_length: 16
         # lldap setup
         # https://github.com/lldap/lldap/blob/main/example_configs/authelia_config.yml
-        ldap:
-          implementation: lldap
-          address: ldap://lldap-ldap.lldap.svc.cluster.local:3890
-          base_dn: dc=${BASE_DN},dc=xyz
-          user: uid=manager,ou=people,dc=${BASE_DN},dc=xyz
+        #ldap:
+       #   implementation: lldap
+       #   address: ldap://lldap-ldap.lldap.svc.cluster.local:3890
+       #   base_dn: dc=${BASE_DN},dc=xyz
+       #   user: uid=manager,ou=people,dc=${BASE_DN},dc=xyz
           # user with lldap_password_manager group
           # above user password in plain text
-          password: ${LLDAP_MANAGER_PASS}
+       #   password: ${LLDAP_MANAGER_PASS}
       notifier:
         disable_startup_check: true
         # smtp setup (example is gmail)

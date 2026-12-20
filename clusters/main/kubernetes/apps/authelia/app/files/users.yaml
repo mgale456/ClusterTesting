@@ -1,0 +1,14 @@
+
+# yaml-language-server: $schema=https://www.authelia.com/schemas/latest/json-schema/user-database.json
+users:
+  # generate password hash with:
+  # podman run --rm -it authelia/authelia:latest authelia crypto hash generate argon2 -p=1 -i=3 -m=2097152
+  # OR
+  # docker run --rm -it authelia/authelia:latest authelia crypto hash generate argon2 -p=1 -i=3 -m=2097152
+  admin:
+    disabled: false
+    displayname: 'Admin'
+    password: '$argon2id$v=19$m=2097152,t=3,p=1$KvEWHxMG2eOYnLmHUYWzvw$bMByS7h0f9RNUCnprsLaa/Wf+e2a/4sadyd1yf96iNs'
+    groups:
+      - 'lldap_admin'
+      - 'lldap_strict_readonly'
