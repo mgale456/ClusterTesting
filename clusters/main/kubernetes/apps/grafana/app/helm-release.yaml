@@ -50,7 +50,7 @@ spec:
           marketplace:
             # renovate: depName="node-exporter-full"
             id: 1860
-            revision: 45
+            revision: 46
         k8s-views-pods: #https://github.com/dotdc/grafana-dashboards-kubernetes/tree/master
           enabled: true
           failOnError: false
