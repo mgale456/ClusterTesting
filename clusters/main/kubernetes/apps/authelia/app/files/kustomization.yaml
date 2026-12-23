@@ -5,6 +5,6 @@ configMapGenerator:
     namespace: authelia
     behavior: create
     files:
-      - ./users.yaml
+      - ./users.secret.yaml
 generatorOptions:
   disableNameSuffixHash: true
