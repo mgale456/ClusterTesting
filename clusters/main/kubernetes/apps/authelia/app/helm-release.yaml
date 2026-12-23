@@ -38,7 +38,6 @@ spec:
         podSpec:
           containers:
             main:
-              #args: sleep 900000
               env:
                 # Update the following secrets with your own values
                 AUTHELIA_SESSION_SECRET: ${AUTHELIA_SESSION_SECRET}
@@ -51,14 +50,10 @@ spec:
       private-key:
         enabled: true
         mountPath: /opt/mg/private.pem
-        #mountPath: /opt/mg
         subPath: private.pem
         readOnly: true
         type: secret
         objectName: private-pem-secret
-        #items:
-        #  - key: private.pem
-        #    path: private.pem
       users:
         enabled: true
         type: secret
@@ -68,9 +63,6 @@ spec:
         objectName: authelia-users
         #optional: false
         expandObjectName: false
-        #items:
-        #  - key: users.yaml
-        #    path: users.yaml
     secret:
       private-pem-secret:
         enabled: true
