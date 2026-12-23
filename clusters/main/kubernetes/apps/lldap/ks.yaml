@@ -10,19 +10,3 @@ spec:
   sourceRef:
     kind: GitRepository
     name: cluster
-  patches:
-    - patch: |-
-        apiVersion: postgresql.cnpg.io/v1
-        kind: Cluster
-        metadata:
-          name: not-used
-        spec:
-          bootstrap:
-            recovery:
-              recoveryTarget:
-                backupID: 20261213T000000
-                targetImmediate: true
-      target:
-        group: postgresql.cnpg.io/v1
-        kind: Cluster
-        labelSelector: helm.toolkit.fluxcd.io/name=lldap
