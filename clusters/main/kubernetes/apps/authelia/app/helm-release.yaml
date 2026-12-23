@@ -67,7 +67,7 @@ spec:
         readOnly: true
         objectName: authelia-users
         #optional: false
-        #expandObjectName: false
+        expandObjectName: false
         #items:
         #  - key: users.yaml
         #    path: users.yaml
