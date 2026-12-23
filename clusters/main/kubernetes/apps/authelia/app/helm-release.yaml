@@ -50,27 +50,27 @@ spec:
         enabled: false
       private-key:
         enabled: true
-        #mountPath: /opt/mg/private.pem
-        mountPath: /opt/mg
-        #subPath: private.pem
+        mountPath: /opt/mg/private.pem
+        #mountPath: /opt/mg
+        subPath: private.pem
         readOnly: true
         type: secret
         objectName: private-pem-secret
-        items:
-          - key: private.pem
-            path: private.pem
+        #items:
+        #  - key: private.pem
+        #    path: private.pem
       users:
         enabled: true
         type: secret
-        mountPath: /opt/mg
-        #subPath: users.yaml
+        mountPath: /opt/mg/users.yaml
+        subPath: users.yaml
         readOnly: true
         objectName: authelia-users
-        optional: false
-        expandObjectName: false
-        items:
-          - key: users.yaml
-            path: users.yaml
+        #optional: false
+        #expandObjectName: false
+        #items:
+        #  - key: users.yaml
+        #    path: users.yaml
     secret:
       private-pem-secret:
         enabled: true

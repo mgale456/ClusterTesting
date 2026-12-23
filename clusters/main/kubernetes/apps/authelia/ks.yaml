@@ -8,6 +8,8 @@ spec:
   interval: 10m
   path: clusters/main/kubernetes/apps/authelia/app
   prune: true
+  dependsOn:
+    - name: authelia-first
   sourceRef:
     kind: GitRepository
     name: cluster
