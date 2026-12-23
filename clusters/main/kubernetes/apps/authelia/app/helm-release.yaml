@@ -50,11 +50,15 @@ spec:
         enabled: false
       private-key:
         enabled: true
-        mountPath: /opt/mg/private.pem
-        subPath: private.pem
+        #mountPath: /opt/mg/private.pem
+        mountPath: /opt/mg
+        #subPath: private.pem
         readOnly: true
         type: secret
         objectName: private-pem-secret
+        items:
+          - key: private.pem
+            path: private.pem
       users:
         enabled: true
         type: secret
