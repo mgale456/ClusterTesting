@@ -35,6 +35,7 @@ spec:
               kind: Cluster
               metadata:
                 name: lldap-cnpg-main
+                namespace: lldap
               spec:
                 bootstrap:
                   recovery:
