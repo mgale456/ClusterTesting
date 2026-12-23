@@ -64,7 +64,7 @@ spec:
         optional: true
         expandObjectName: false
         items:
-          - key: users.secret.yaml
+          - key: users.yaml
             path: /opt/mg/users.yaml
     secret:
       private-pem-secret:
