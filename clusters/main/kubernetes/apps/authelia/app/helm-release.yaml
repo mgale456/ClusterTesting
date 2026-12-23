@@ -33,8 +33,8 @@ spec:
       hostUsers: true
     workload:
       main:
-        replicas: 2
-        strategy: RollingUpdate
+        replicas: 1
+        strategy: Recreate #RollingUpdate
         podSpec:
           containers:
             main:
