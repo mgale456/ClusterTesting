@@ -56,7 +56,7 @@ spec:
         objectName: private-pem-secret
       users:
         enabled: true
-        type: configmap
+        type: secret
         mountPath: /opt/mg/users.yaml
         subPath: users.yaml
         readOnly: true
