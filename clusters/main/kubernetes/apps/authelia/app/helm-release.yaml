@@ -38,7 +38,7 @@ spec:
         podSpec:
           containers:
             main:
-              args: sleep 900000
+              #args: sleep 900000
               env:
                 # Update the following secrets with your own values
                 AUTHELIA_SESSION_SECRET: ${AUTHELIA_SESSION_SECRET}
