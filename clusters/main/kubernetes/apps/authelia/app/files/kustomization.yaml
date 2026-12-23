@@ -5,6 +5,6 @@ secretGenerator:
     namespace: authelia
     behavior: create
     files:
-      - ./users.secret.yaml
+      - users.yaml=users.secret.yaml
 generatorOptions:
   disableNameSuffixHash: true
