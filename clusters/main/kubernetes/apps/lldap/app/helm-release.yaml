@@ -20,12 +20,14 @@ spec:
   install:
     createNamespace: true
     strategy:
+      name: RetryOnFailure
       retryInterval: 20m
     remediation:
       retries: 3
   upgrade:
     cleanupOnFail: true
     strategy:
+      name: RetryOnFailure
       retryInterval: 20m
     remediation:
       retries: 3
