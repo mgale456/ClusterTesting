@@ -58,7 +58,7 @@ spec:
               spec:
                 configuration:
                   wal:
-                    maxParallel: 2
+                    maxParallel: 4
   values:
     TZ: ${TZ}
     credentials:
