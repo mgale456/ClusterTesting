@@ -38,7 +38,7 @@ spec:
                 namespace: lldap
               spec:
                 bootstrap:
-                  weirdvalue: true
+                  #weirdvalue: true
                   recovery:
                     recoveryTarget:
                       backupID: 20261213T000000
