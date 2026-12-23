@@ -93,6 +93,7 @@ spec:
 
     dependencies:
       postgresql:
+        enabled: false
         operator:
           mode: recovery
           backups:
