@@ -13,3 +13,9 @@ creation_rules:
   - path_regex: talsecret.yaml
     age: age1v0h4jwykmv73pklnjtfxzfa6uya3a7345d9gcs0xs582tw8ar3msg6fkt8
 ## DO NOT REMOVE: Personal setting go under this line
+#
+
+# CUSTOM by mgale
+  - path_regex: autheliausers.yaml
+    age: age1v0h4jwykmv73pklnjtfxzfa6uya3a7345d9gcs0xs582tw8ar3msg6fkt8
+    encrypted_regex: "(^users)"
