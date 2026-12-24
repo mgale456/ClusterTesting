@@ -28,6 +28,9 @@ spec:
   uninstall:
     keepHistory: false
   values:
+    image:
+      repository: ghcr.io/gtsteffaniak/filebrowser
+      tag: 2.1.1
     TZ: ${TZ}
     credentials:
       mys3:
