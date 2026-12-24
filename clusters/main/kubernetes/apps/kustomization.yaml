@@ -22,7 +22,7 @@ resources:
   - outline/ks.yaml
   - openspeedtest/ks.yaml
   - valetudo-external-service/ks.yaml
-  - filebrowser/ks.yaml
+  #- filebrowser/ks.yaml
   - authelia/ks.yaml
   - authelia/ksfirst.yaml
   #- lldap/ks.yaml  - removed due to cnpg restore troubles and simplify the stack
