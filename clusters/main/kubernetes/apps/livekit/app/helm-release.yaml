@@ -69,7 +69,7 @@ spec:
                 LIVEKIT_KEY: ${LK_MATRIX_KEY}
                 LIVEKIT_SECRET: ${LK_MATRIX_SECRET}
                 LIVEKIT_FULL_ACCESS_HOMESERVERS: "matrix.${INGRESS_URL},${INGRESS_URL}"
-                LIVEKIT_HS_SERVER_NAME: ${INGRESS_URL}
+                #LIVEKIT_HS_SERVER_NAME: ${INGRESS_URL}
               probes:
                 liveness: &probes
                   enabled: true
