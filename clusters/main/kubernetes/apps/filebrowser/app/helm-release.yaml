@@ -45,9 +45,9 @@ spec:
             cleanupCachePVC: true
             credentials: mys3
             dest:
-              enabled: true
+              enabled: false
             src:
-              enabled: true
+              enabled: false
       database:
         volsync:
           - name: b2
@@ -55,21 +55,38 @@ spec:
             cleanupCachePVC: true
             credentials: mys3
             dest:
-              enabled: true
+              enabled: false
             src:
-              enabled: true
+              enabled: false
       data:
         enabled: true
         mountPath: /data
         type: nfs
         path: /mnt/MainPool/shared
         server: ${TRUENAS_EXTERNAL_IP}
-#    workload:
-#      main:
-#        podSpec:
-#          containers:
-#            main:
-#              command:
-#                - "sleep"
-#                - "90000"
-#          command: "/filebrowser config set --auth.method=proxy --auth.header=Remote-User"
+
+    workload:
+      main:
+        podSpec:
+          containers:
+            main:
+              env: [] # disable admin password env
+    
+    filebrowser:
+      server:
+        sources:
+          - path: /data/shared
+            name: Shared Files
+            config:
+              defaultEnabled: true
+          - path: /data/Michael
+            name: Michael's Files
+            config:
+              denyByDefault: true
+      auth:
+        methods:
+          proxy:
+            enabled: true
+            header: "Remote-User"
+            groupsClaim: "Remote-Groups"
+            adminGroup: "lldap_admin"
