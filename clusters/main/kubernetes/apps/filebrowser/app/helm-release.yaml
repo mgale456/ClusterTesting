@@ -68,16 +68,24 @@ spec:
         path: /mnt/MainPool/shared
         server: ${TRUENAS_EXTERNAL_IP}
 
+      cache:
+        enabled: true
+        mountPath: /opt/filebrowsercache
+        type: emptyDir
+        medium: ""
+
     workload:
       main:
         podSpec:
           containers:
             main:
-              env: {} # disable admin password env
+              env:
+                FILEBROWSER_ADMIN_PASSWORD: [] # disable admin password env
+                FILEBROWSER_CONFIG: /config/config.yaml
 
     filebrowser:
       server:
-        cacheDir: /tmp/filebrowser
+        cacheDir: /opt/filebrowsercache
         sources:
           - path: /data/shared
             name: Shared Files
