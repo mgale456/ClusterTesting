@@ -80,7 +80,7 @@ spec:
           containers:
             main:
               env:
-                FILEBROWSER_ADMIN_PASSWORD: [] # disable admin password env
+                FILEBROWSER_ADMIN_PASSWORD: admin # disable admin password env
                 FILEBROWSER_CONFIG: /config/config.yaml
 
     filebrowser:
