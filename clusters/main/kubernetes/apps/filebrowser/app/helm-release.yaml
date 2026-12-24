@@ -30,7 +30,7 @@ spec:
   values:
     image:
       repository: ghcr.io/gtsteffaniak/filebrowser
-      tag: 2.1.1
+      tag: 2.1.1-stable@sha256:a4b5a66f29307f288f38e418a0bf0ed0bd28b47f0993131339d84de07550022b
     TZ: ${TZ}
     credentials:
       mys3:
