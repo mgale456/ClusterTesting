@@ -77,6 +77,7 @@ spec:
 
     filebrowser:
       server:
+        cacheDir: /tmp/filebrowser
         sources:
           - path: /data/shared
             name: Shared Files
@@ -88,6 +89,8 @@ spec:
               denyByDefault: true
       auth:
         methods:
+          password:
+            enabled: false
           proxy:
             enabled: true
             header: "Remote-User"
