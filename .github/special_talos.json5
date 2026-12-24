@@ -32,6 +32,14 @@
       "matchPackageNames": ["forgejo.ellis.link/continuwuation/continuwuity"],
       "labels": ["type/minor", "calver"],
       "addLabels": null
+    },
+    { 
+      "description": ["Block automerge for livekit-jwt-service version Minor due to beta"],
+      "matchUpdateTypes": ["minor"],
+      "automerge": false,
+      "matchPackageNames": ["ghcr.io/element-hq/lk-jwt-service"],
+      "labels": ["type/minor"],
+      "addLabels": null
     }
   ]
 }

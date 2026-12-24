@@ -36,7 +36,7 @@ spec:
       tag: v1.14.1@sha256:d5156d09b1053fd51a11d4cb568031185813044ea6a93a19363705fa270b1b3c
     jwt-image:
       repository: ghcr.io/element-hq/lk-jwt-service
-      tag: 0.11.0@sha256:72fe4465669c0cd5ebd2ade5466f6d03737543b370fc9978c80088009765f037
+      tag: 0.10.1@sha256:52f52d95aa999f225dc38bd69ac521a73cda7379388b9f80acba5961fa6e94c9
     workload:
       main:
         enabled: true
@@ -69,6 +69,7 @@ spec:
                 LIVEKIT_KEY: ${LK_MATRIX_KEY}
                 LIVEKIT_SECRET: ${LK_MATRIX_SECRET}
                 LIVEKIT_FULL_ACCESS_HOMESERVERS: "matrix.${INGRESS_URL},${INGRESS_URL}"
+                LIVEKIT_HS_SERVER_NAME: ${INGRESS_URL}
               probes:
                 liveness: &probes
                   enabled: true
