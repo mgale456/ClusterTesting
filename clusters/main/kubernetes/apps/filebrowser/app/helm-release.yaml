@@ -70,8 +70,8 @@ spec:
         podSpec:
           containers:
             main:
-              env: [] # disable admin password env
-    
+              env: {} # disable admin password env
+
     filebrowser:
       server:
         sources:
